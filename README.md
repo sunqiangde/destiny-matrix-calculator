@@ -20,3 +20,7 @@ function yearlyArcana(day, month, year) {
 - Compatibility: https://www.humandestinymatrix.com/destiny-matrix-compatibility
 - Money Line: https://www.humandestinymatrix.com/destiny-matrix-money-line
 - Love Line: https://www.humandestinymatrix.com/destiny-matrix-love-line
+
+## 2027 Arcana Reflection Planner
+
+Prefer paper? The optional [2027 Arcana Reflection Planner](https://humandestinymatrix.gumroad.com/l/admisa) is a 60-page printable workbook ($7.99) with guides for all 22 Arcana plus monthly planning and review pages for 2027. The calculator above stays free.
